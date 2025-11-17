@@ -1,1 +1,1 @@
-# TECH-JS
+# TECH-JS tps and exercises

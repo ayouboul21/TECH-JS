@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simple Homepage</title>
+<style>
+    :root{--accent:#2563eb;--muted:#6b7280}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;padding:2rem;background:#f7fafc;color:#0f172a}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:2rem}
+    .brand{font-weight:700;color:var(--accent);text-decoration:none}
+    main{max-width:800px}
+    h1{margin:0 0 .5rem;font-size:1.5rem}
+    p{margin:0 0 1rem;color:var(--muted)}
+    a.btn{display:inline-block;padding:.5rem .75rem;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none}
+    footer{margin-top:2rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+    <a class="brand" href="#">Simple Page</a>
+    <nav><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+    <h1>Fast · Minimal · Responsive</h1>
+    <p>A tiny starting template you can drop into a project and edit.</p>
+    <p><a class="btn" href="#get-started">Get started</a></p>
+
+    <section id="contact" aria-label="contact" style="margin-top:1.5rem">
+        <h2 style="font-size:1rem;margin:.25rem 0">Contact</h2>
+        <p style="margin:0;color:var(--muted)">Email: myemail@gmail.com</p>
+    </section>
+</main>
+
+<footer>
+    <span id="year"></span> — Simple Page
+</footer>
+
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
